@@ -47,11 +47,25 @@
   "work_subtitle": "analytics and apps",
   "projects": [
     {
-      "repo": "Uber Ride Analytics",
-      "description": "Explore demand, revenue and rider behavior across 150,000 Uber bookings.",
-      "language": "Power BI",
-      "language_color": "#f2c811",
-      "url": "https://github.com/krishnamx07/Uber-Ride-Analytics-Dashboard"
+      "repo": "CodeMentor",
+      "description": "Ask questions about a codebase and explore the files behind each answer.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "url": "https://github.com/krishnamx07/codementor-ai"
+    },
+    {
+      "repo": "BananaCare AI",
+      "description": "Upload a banana leaf photo to check for signs of disease.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "url": "https://github.com/krishnamx07/BananaCare"
+    },
+    {
+      "repo": "Hostel Management",
+      "description": "Track hostel complaints and automatically assign them to staff.",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "url": "https://github.com/krishnamx07/Smart-Hostel-Complaint-Management-System"
     },
     {
       "repo": "SQL Data Warehouse",
@@ -59,20 +73,6 @@
       "language": "TSQL",
       "language_color": "#e38c00",
       "url": "https://github.com/krishnamx07/sql-data-warehouse-project"
-    },
-    {
-      "repo": "Customer Behavior",
-      "description": "Analyze shopping patterns with Python, SQL and Power BI.",
-      "language": "Jupyter Notebook",
-      "language_color": "#da5b0b",
-      "url": "https://github.com/krishnamx07/customer_behavior_analysis"
-    },
-    {
-      "repo": "Linkbrief",
-      "description": "Paste a public webpage link to get a short AI summary.",
-      "language": "JavaScript",
-      "language_color": "#f1e05a",
-      "url": "https://github.com/krishnamx07/linkbrief"
     }
   ],
   "tools": [

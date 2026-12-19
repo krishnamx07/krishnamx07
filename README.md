@@ -18,10 +18,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/krishnamx07/Uber-Ride-Analytics-Dashboard"><img src="assets/project-1.svg" width="49%" alt="Uber Ride Analytics: Explore demand, revenue and rider behavior across 150,000 Uber bookings."></a>
-  <a href="https://github.com/krishnamx07/sql-data-warehouse-project"><img src="assets/project-2.svg" width="49%" alt="SQL Data Warehouse: Load and transform raw data into SQL Server tables for reporting."></a>
-  <a href="https://github.com/krishnamx07/customer_behavior_analysis"><img src="assets/project-3.svg" width="49%" alt="Customer Behavior: Analyze shopping patterns with Python, SQL and Power BI."></a>
-  <a href="https://github.com/krishnamx07/linkbrief"><img src="assets/project-4.svg" width="49%" alt="Linkbrief: Paste a public webpage link to get a short AI summary."></a>
+  <a href="https://github.com/krishnamx07/codementor-ai"><img src="assets/project-1.svg" width="49%" alt="CodeMentor: Ask questions about a codebase and explore the files behind each answer."></a>
+  <a href="https://github.com/krishnamx07/BananaCare"><img src="assets/project-2.svg" width="49%" alt="BananaCare AI: Upload a banana leaf photo to check for signs of disease."></a>
+  <a href="https://github.com/krishnamx07/Smart-Hostel-Complaint-Management-System"><img src="assets/project-3.svg" width="49%" alt="Hostel Management: Track hostel complaints and automatically assign them to staff."></a>
+  <a href="https://github.com/krishnamx07/sql-data-warehouse-project"><img src="assets/project-4.svg" width="49%" alt="SQL Data Warehouse: Load and transform raw data into SQL Server tables for reporting."></a>
 </p>
 
 <p align="center">
