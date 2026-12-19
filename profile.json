@@ -1,0 +1,92 @@
+{
+  "username": "krishnamx07",
+  "name": "Krushna",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Data analytics",
+    "Power BI",
+    "SQL & Python"
+  ],
+  "chips": [
+    "@krishnamx07",
+    "Open to collaboration"
+  ],
+  "headlines": [
+    "Where do riders book the most trips?",
+    "What makes a customer leave?",
+    "Which products bring buyers back?"
+  ],
+  "about": "I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits.",
+  "now": "building interactive dashboards and learning DAX optimization.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "krushna-x7.runs-on.dev",
+      "url": "https://krushna-x7.runs-on.dev"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "krushna-mahajan07",
+      "url": "https://linkedin.com/in/krushna-mahajan07"
+    },
+    {
+      "kind": "instagram",
+      "label": "Instagram",
+      "handle": "@krishna_x7",
+      "url": "https://instagram.com/krishna_x7"
+    },
+    {
+      "kind": "x",
+      "label": "X",
+      "handle": "@krsna_yk",
+      "url": "https://x.com/krsna_yk"
+    }
+  ],
+  "work_subtitle": "analytics and apps",
+  "projects": [
+    {
+      "repo": "Uber Ride Analytics",
+      "description": "Explore demand, revenue and rider behavior across 150,000 Uber bookings.",
+      "language": "Power BI",
+      "language_color": "#f2c811",
+      "url": "https://github.com/krishnamx07/Uber-Ride-Analytics-Dashboard"
+    },
+    {
+      "repo": "SQL Data Warehouse",
+      "description": "Load and transform raw data into SQL Server tables for reporting.",
+      "language": "TSQL",
+      "language_color": "#e38c00",
+      "url": "https://github.com/krishnamx07/sql-data-warehouse-project"
+    },
+    {
+      "repo": "Customer Behavior",
+      "description": "Analyze shopping patterns with Python, SQL and Power BI.",
+      "language": "Jupyter Notebook",
+      "language_color": "#da5b0b",
+      "url": "https://github.com/krishnamx07/customer_behavior_analysis"
+    },
+    {
+      "repo": "Linkbrief",
+      "description": "Paste a public webpage link to get a short AI summary.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "url": "https://github.com/krishnamx07/linkbrief"
+    }
+  ],
+  "tools": [
+    "py",
+    "mysql",
+    "postgres",
+    "java",
+    "js",
+    "html",
+    "css",
+    "git",
+    "github",
+    "vscode",
+    "firebase",
+    "vercel"
+  ]
+}
