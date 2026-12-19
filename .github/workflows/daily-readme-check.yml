@@ -1,0 +1,28 @@
+name: Daily README check
+on:
+  schedule:
+    - cron: '17 4,12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily-readme-check.yml']
+permissions:
+  contents: write
+concurrency: daily-readme-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          set -eu
+          test -s README.md
+          day=$(TZ=Asia/Kolkata date +%F)
+          message="Automated README check $day"
+          if git log -1 --fixed-strings --grep="$message" --format=%H | grep -q .; then exit 0; fi
+          git config user.name krishnamx07
+          git config user.email "88646425+krishnamx07@users.noreply.github.com"
+          git commit --allow-empty -m "$message" -m "README.md blob $(git rev-parse HEAD:README.md)"
+          git push origin HEAD:main
