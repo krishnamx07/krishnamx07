@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Krushna. Data analytics / Power BI / SQL &amp; Python.">
+  <img src="assets/hero.svg" width="100%" alt="Krushna · Data analytics, Power BI, SQL and Python · Open to collaboration">
 </p>
 
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="Where do riders book the most trips? What makes a customer leave? Which products bring buyers back? I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits. Right now: building interactive dashboards and learning DAX optimization.">
-</p>
+I use **SQL and Python** to clean data and **Power BI** to explore it. My projects look at where riders book trips, why customers leave, and which products bring shoppers back.
+
+I'm currently building interactive dashboards and learning how to optimize DAX measures.
 
 <p align="center">
   <a href="https://krushna-x7.runs-on.dev"><img src="assets/link-1.svg" width="24%" alt="Portfolio krushna-x7.runs-on.dev"></a>
