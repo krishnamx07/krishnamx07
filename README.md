@@ -14,10 +14,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
-</p>
-
-<p align="center">
   <a href="https://github.com/krishnamx07/codementor-ai"><img src="assets/project-codementor.svg" width="49%" alt="CodeMentor: Ask questions about a codebase and explore the files behind each answer."></a>
   <a href="https://github.com/krishnamx07/BananaCare"><img src="assets/project-bananacare.svg" width="49%" alt="BananaCare AI: Upload a banana leaf photo to check for signs of disease."></a>
   <a href="https://github.com/krishnamx07/Smart-Hostel-Complaint-Management-System"><img src="assets/project-hostel-management.svg" width="49%" alt="Hostel Management: Track hostel complaints and automatically assign them to staff."></a>
