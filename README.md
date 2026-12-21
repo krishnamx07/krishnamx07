@@ -1,8 +1,9 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Krushna. Open to collaboration. I use SQL and Python to clean data and Power BI to explore it. My projects look at where riders book trips, why customers leave, and which products bring shoppers back. I'm currently building interactive dashboards and learning how to optimize DAX measures.">
-  </picture>
+  <img src="assets/hero.svg" width="100%" alt="Krushna. Data analytics / Power BI / SQL &amp; Python.">
+</p>
+
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Where do riders book the most trips? What makes a customer leave? Which products bring buyers back? I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits. Right now: building interactive dashboards and learning DAX optimization.">
 </p>
 
 <p align="center">
