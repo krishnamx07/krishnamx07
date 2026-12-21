@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/mobile/about.svg"><img src="assets/about.svg" width="100%" alt="Where do riders book the most trips? What makes a customer leave? Which products bring buyers back? I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits. Right now: building interactive dashboards and learning DAX optimization."></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/mobile/about.svg"><img src="assets/about.svg" width="100%" alt="About me. Rotating questions about my 14 projects, starting with CodeMentor, BananaCare, SQL Data Warehouse, Hostel Management, Customer Churn and IPL Analytics. I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits. Right now: building interactive dashboards and learning DAX optimization."></picture>
 </p>
 
 <p align="center">

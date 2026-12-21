@@ -12,9 +12,20 @@
     "Open to collaboration"
   ],
   "headlines": [
+    "Which files explain how this code works?",
+    "Can a leaf photo reveal banana plant disease?",
+    "How does raw data reach a reporting table?",
+    "Who should handle a hostel complaint?",
+    "Which subscribers are most likely to leave?",
+    "Who scored the most runs in each IPL season?",
     "Where do riders book the most trips?",
-    "What makes a customer leave?",
-    "Which products bring buyers back?"
+    "How do shopping habits vary by age?",
+    "Which products drive the most sales?",
+    "Can AI sum up a webpage in a few lines?",
+    "Which patients still need a doctor visit?",
+    "How can residents track a city complaint?",
+    "How can a sidebar give photos more room?",
+    "Can CSS recreate a music player layout?"
   ],
   "about": "I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits.",
   "now": "building interactive dashboards and learning DAX optimization.",
