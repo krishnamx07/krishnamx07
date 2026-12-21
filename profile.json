@@ -27,6 +27,64 @@
     "How can a sidebar give photos more room?",
     "Can CSS recreate a music player layout?"
   ],
+  "projectDescriptions": {
+    "Which files explain how this code works?": {
+      "project": "CodeMentor AI",
+      "description": "Ask about a codebase and follow the answer back to the files that explain it."
+    },
+    "Can a leaf photo reveal banana plant disease?": {
+      "project": "BananaCare",
+      "description": "Upload a banana leaf photo to check for visible signs of disease."
+    },
+    "How does raw data reach a reporting table?": {
+      "project": "SQL Data Warehouse",
+      "description": "Follow raw records through the Bronze, Silver and Gold layers in SQL Server."
+    },
+    "Who should handle a hostel complaint?": {
+      "project": "Hostel Management",
+      "description": "The portal routes complaints to staff so students can track each repair."
+    },
+    "Which subscribers are most likely to leave?": {
+      "project": "Customer Churn Analysis",
+      "description": "I use Python and SQL to compare churn across subscriber groups."
+    },
+    "Who scored the most runs in each IPL season?": {
+      "project": "IPL Analytics",
+      "description": "Explore each season’s Orange Cap winner in my Power BI dashboard."
+    },
+    "Where do riders book the most trips?": {
+      "project": "Uber Ride Analytics",
+      "description": "Compare pickup demand across 150,000 synthetic ride records in Power BI."
+    },
+    "How do shopping habits vary by age?": {
+      "project": "Customer Shopping Behavior",
+      "description": "I use SQL to compare spending across age groups in retail transactions."
+    },
+    "Which products drive the most sales?": {
+      "project": "Python Sales Analysis",
+      "description": "I filter sales by date and category and calculate revenue in Python."
+    },
+    "Can AI sum up a webpage in a few lines?": {
+      "project": "Linkbrief",
+      "description": "Paste a public URL to get a short AI summary of the page."
+    },
+    "Which patients still need a doctor visit?": {
+      "project": "FactWise Care",
+      "description": "Staff can track daily temperatures and coordinate doctor rounds across 74 beds."
+    },
+    "How can residents track a city complaint?": {
+      "project": "Smart City System",
+      "description": "Residents report local issues and track progress as city staff resolve them."
+    },
+    "How can a sidebar give photos more room?": {
+      "project": "Photo Studio",
+      "description": "The sidebar puts navigation beside the photos in this HTML and CSS layout."
+    },
+    "Can CSS recreate a music player layout?": {
+      "project": "Spotify UI",
+      "description": "I used HTML and CSS to recreate the library, playlists and player controls."
+    }
+  },
   "about": "I use SQL and Python to clean data and Power BI to explore it. My projects cover ride demand, customer churn and shopping habits.",
   "now": "building interactive dashboards and learning DAX optimization.",
   "links": [
