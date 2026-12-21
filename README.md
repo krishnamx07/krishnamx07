@@ -2,9 +2,12 @@
   <img src="assets/hero.svg" width="100%" alt="Krushna · Data analytics, Power BI, SQL and Python · Open to collaboration">
 </p>
 
-I use **SQL and Python** to clean data and **Power BI** to explore it. My projects look at where riders book trips, why customers leave, and which products bring shoppers back.
-
-I'm currently building interactive dashboards and learning how to optimize DAX measures.
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
+    <img src="assets/about.svg" width="100%" alt="About me. I use SQL and Python to clean data and Power BI to explore it. My projects look at where riders book trips, why customers leave, and which products bring shoppers back. I'm currently building interactive dashboards and learning how to optimize DAX measures.">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://krushna-x7.runs-on.dev"><img src="assets/link-1.svg" width="24%" alt="Portfolio krushna-x7.runs-on.dev"></a>

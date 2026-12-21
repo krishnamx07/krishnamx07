@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" width="620" height="430" role="img" aria-label="About Krushna">
+<defs>
+<linearGradient id="glass" x2="1" y2=".45"><stop stop-color="#151638"/><stop offset=".55" stop-color="#080b21"/><stop offset="1" stop-color="#211035"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#53ffe5"/><stop offset=".52" stop-color="#6655ee"/><stop offset="1" stop-color="#ff63c0"/></linearGradient>
+<filter id="glow" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ac9fff" opacity=".14"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.type{animation:write 1.8s steps(34) both}
+.pulse{animation:beat 2.4s ease-in-out infinite}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes beat{50%{opacity:.2}}
+}
+</style>
+<rect x="1" y="1" width="618" height="428" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
+<rect width="100%" height="100%" rx="22" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" font-size="25" fill="#61fff1" font-weight="bold" letter-spacing="3">
+<text x="34" y="51" filter="url(#glow)" opacity=".6">&gt;_ ABOUT ME</text>
+<text x="34" y="51">&gt;_ ABOUT ME</text></g>
+<path d="M260 42 H500" stroke="url(#edge)" opacity=".55"/>
+<g transform="translate(532 42)"><circle r="5" fill="#69ffe6"/><circle cx="22" r="5" fill="#af88ff"/><circle cx="44" r="5" fill="#ff71bd"/></g>
+<g fill="#f2f1ff" font-family="Arial,sans-serif" font-size="28">
+<text class="type" x="34" y="102">I use <tspan fill="#64ffdf" font-weight="bold">SQL</tspan> and <tspan fill="#ff88cd" font-weight="bold">Python</tspan> to clean data</text>
+<text x="34" y="141">and <tspan fill="#ffdb75" font-weight="bold">Power BI</tspan> to explore it.</text>
+<text x="34" y="180">My projects look at where riders</text>
+<text x="34" y="219">book trips, why customers leave,</text>
+<text x="34" y="258">and which products bring shoppers back.</text>
+<path d="M34 317H586" stroke="#8976de" opacity=".45"/>
+<circle class="pulse" cx="43" cy="354" r="13" fill="#34ff99" filter="url(#glow)" opacity=".85"/>
+<circle cx="43" cy="354" r="6" fill="#63ffb0"/>
+<text x="66" y="362" font-size="25" fill="#dedaff"><tspan font-weight="bold" fill="#67ffba">NOW</tspan> &#183; Building interactive dashboards<tspan x="66" dy="34">and learning how to optimize DAX measures.</tspan></text></g></svg>
